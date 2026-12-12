@@ -1,0 +1,110 @@
+[
+  {
+    "run": 1,
+    "fcp": 2056,
+    "lcp": {
+      "t": 2056,
+      "el": "H1"
+    },
+    "htmlEnd": 599,
+    "loadEnd": 2387,
+    "photoEnd": 1236,
+    "fontEnd": 2127,
+    "fontsReady": 648,
+    "priceInHtmlAtFirstSample": true,
+    "gridTopFirst": 425.25,
+    "gridTopLast": 425.25,
+    "gridMovePx": 0,
+    "gridSamples": [
+      {
+        "t": 1554,
+        "top": 425.25
+      }
+    ],
+    "cls": 0,
+    "shifts": [],
+    "buttons": 22,
+    "soldOut": 4,
+    "minButtonSide": 56,
+    "testIds": {
+      "size-grid": 1,
+      "size-button": 22,
+      "size-button-sold-out": 4,
+      "main-photo": 1,
+      "price": 1
+    },
+    "overflowX": 0
+  },
+  {
+    "run": 2,
+    "fcp": 1404,
+    "lcp": {
+      "t": 1404,
+      "el": "H1"
+    },
+    "htmlEnd": 600,
+    "loadEnd": 2344,
+    "photoEnd": 1179,
+    "fontEnd": 2077,
+    "fontsReady": 605,
+    "priceInHtmlAtFirstSample": true,
+    "gridTopFirst": 425.25,
+    "gridTopLast": 425.25,
+    "gridMovePx": 0,
+    "gridSamples": [
+      {
+        "t": 1389,
+        "top": 425.25
+      }
+    ],
+    "cls": 0,
+    "shifts": [],
+    "buttons": 22,
+    "soldOut": 4,
+    "minButtonSide": 56,
+    "testIds": {
+      "size-grid": 1,
+      "size-button": 22,
+      "size-button-sold-out": 4,
+      "main-photo": 1,
+      "price": 1
+    },
+    "overflowX": 0
+  },
+  {
+    "run": 3,
+    "fcp": 1460,
+    "lcp": {
+      "t": 1460,
+      "el": "H1"
+    },
+    "htmlEnd": 595,
+    "loadEnd": 2339,
+    "photoEnd": 1192,
+    "fontEnd": 2113,
+    "fontsReady": 616,
+    "priceInHtmlAtFirstSample": true,
+    "gridTopFirst": 425.25,
+    "gridTopLast": 425.25,
+    "gridMovePx": 0,
+    "gridSamples": [
+      {
+        "t": 1430,
+        "top": 425.25
+      }
+    ],
+    "cls": 0,
+    "shifts": [],
+    "buttons": 22,
+    "soldOut": 4,
+    "minButtonSide": 56,
+    "testIds": {
+      "size-grid": 1,
+      "size-button": 22,
+      "size-button-sold-out": 4,
+      "main-photo": 1,
+      "price": 1
+    },
+    "overflowX": 0
+  }
+]

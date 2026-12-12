@@ -3,7 +3,7 @@ import type { Size } from "@/lib/product";
 
 export function SizeGrid({ sizes }: { sizes: Size[] }) {
   return (
-    <ul className="grid grid-cols-4 gap-2">
+    <ul data-testid="size-grid" className="grid grid-cols-4 gap-2">
       {sizes.map((size) => (
         <li key={size.sku}>
           <SizeButton size={size} />

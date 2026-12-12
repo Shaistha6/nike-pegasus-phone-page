@@ -1,0 +1,38 @@
+[
+  {
+    "run": 1,
+    "fcp": 1504,
+    "lcp": {
+      "t": 1504,
+      "el": "H1"
+    },
+    "htmlEnd": 625,
+    "loadEnd": 5502,
+    "photoEnd": 5241,
+    "fontEnd": 5496,
+    "fontsReady": 652,
+    "priceInHtmlAtFirstSample": true,
+    "gridTopFirst": 425.25,
+    "gridTopLast": 425.25,
+    "gridMovePx": 0,
+    "gridSamples": [
+      {
+        "t": 1474,
+        "top": 425.25
+      }
+    ],
+    "cls": 0,
+    "shifts": [],
+    "buttons": 22,
+    "soldOut": 4,
+    "minButtonSide": 56,
+    "testIds": {
+      "size-grid": 1,
+      "size-button": 22,
+      "size-button-sold-out": 4,
+      "main-photo": 1,
+      "price": 1
+    },
+    "overflowX": 0
+  }
+]

@@ -12,7 +12,7 @@ On a phone, late-loading photos push the size buttons down, so shoppers tap the 
 - On phones the shoe page shows a squished desktop version.
 - The page jumps while loading, so runners order the wrong size.
 - A new running shoe is about to launch on this page.
-
+check for stock list /Users/sps/Desktop/zero/Pegasus 43 size and stock list.json
 ## Outcome
 - A phone-first launch page for the new running shoe.
 - The size selector stays totally still while photos and fonts load.

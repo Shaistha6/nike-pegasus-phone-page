@@ -9,7 +9,7 @@ export default function Page() {
     <>
       <main className="mx-auto max-w-[430px] pb-bar">
         <ProductSummary name={product.name} colorway={product.colorway} price={product.price} />
-        <ProductPhoto label="Main photo placeholder" priority />
+        <ProductPhoto label="Main photo placeholder" priority testId="main-photo" />
 
         <section aria-labelledby="size-heading" className="px-gutter">
           <h2 id="size-heading" className="flex h-12 items-center text-base font-semibold">

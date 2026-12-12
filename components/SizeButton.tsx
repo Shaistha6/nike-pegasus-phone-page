@@ -21,6 +21,7 @@ export function SizeButton({ size }: { size: Size }) {
     <button
       type="button"
       disabled={size.status === "sold_out"}
+      data-testid={size.status === "sold_out" ? "size-button-sold-out" : "size-button"}
       aria-label={`Men's ${size.men}, women's ${size.women}${spoken[size.status]}`}
       className={`${base} ${states[size.status]}`}
     >
