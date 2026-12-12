@@ -92,7 +92,7 @@ None of these move the grid. They're options for a faster first paint, not fixes
 | Best practices | 100 |
 | SEO | 63 (the page is set to "noindex" on purpose, as a student concept) |
 
-One accessibility check failed without lowering the score: **the size buttons' spoken names don't contain their visible text.** A button shows "M 4.5 W 6" but is named "Men's 4.5, women's 6". Someone using voice control who says "tap M 4.5" may not reach it. See open issue 4.
+One accessibility check failed without lowering the score: **the size buttons' spoken names don't contain their visible text.** A button shows "M 4.5 W 6" but is named "Men's 4.5, women's 6". Someone using voice control who says "tap M 4.5" may not reach it. This has since been fixed; see open issue 4.
 
 ## Lighthouse runs (profile settings)
 
@@ -124,7 +124,7 @@ Lighthouse's simulated timings are faster than the trace's real slowed timings. 
 1. **The main photo is not yet the largest-content element.** Chrome skips the placeholder as too plain to count, so the name heading is reported instead. With a real photo, `main-photo` should become the largest element, as the profile expects. It will then need a source at least 1125 px wide for a 3× screen, and the trace should be re-run.
 2. **Re-run on the live page** once it's deployed to Vercel, as the profile requires.
 3. **The page still says "Launch date: 10 December 2026"**, which has now passed.
-4. **Size button names don't match their visible text** (found by the MCP Lighthouse audit). The fix is to start each button's name with the visible text, for example "M 4.5 W 6: Men's 4.5, women's 6". It doesn't change the button's size or position. Not changed yet.
+4. ~~**Size button names don't match their visible text**~~ **Fixed.** Each button's name now starts with its visible text, for example "M 4.5 W 6: men's 4.5, women's 6, low stock". A re-run of the MCP Lighthouse audit passes the check (accessibility still 100, 49 of 50 audits passed; only the intended "noindex" fails). A Slow 4G re-check showed the grid still at 425.25 px with 0 layout shift, and every button still 56 px.
 
 ## Raw files
 

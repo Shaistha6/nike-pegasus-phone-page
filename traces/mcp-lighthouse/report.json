@@ -4,13 +4,13 @@
   "mainDocumentUrl": "http://localhost:3000/",
   "finalDisplayedUrl": "http://localhost:3000/",
   "finalUrl": "http://localhost:3000/",
-  "fetchTime": "2026-12-12T08:31:29.549Z",
+  "fetchTime": "2026-12-12T08:36:30.842Z",
   "gatherMode": "navigation",
   "runWarnings": [],
   "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
   "environment": {
     "hostUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-    "benchmarkIndex": 537,
+    "benchmarkIndex": 611.5,
     "credits": {
       "axe-core": "4.14.0",
       "ard": "0.91 (f073b1e)"
@@ -985,9 +985,9 @@
     },
     "label-content-name-mismatch": {
       "id": "label-content-name-mismatch",
-      "title": "Elements with visible text labels do not have matching accessible names.",
+      "title": "Elements with visible text labels have matching accessible names.",
       "description": "Visible text labels that do not match the accessible name can result in a confusing experience for screen reader users. [Learn more about accessible names](https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch).",
-      "score": 0,
+      "score": 1,
       "scoreDisplayMode": "binary",
       "details": {
         "type": "table",
@@ -1002,515 +1002,7 @@
             "label": "Failing Elements"
           }
         ],
-        "items": [
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-0-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,0,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 453,
-                "bottom": 509,
-                "left": 16,
-                "right": 105,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" disabled=\"\" data-testid=\"size-button-sold-out\" aria-label=\"Men's 3.5, women's 5, sold out\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 3.5\nW 5",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-1-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,1,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 453,
-                "bottom": 509,
-                "left": 113,
-                "right": 202,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 4, women's 5.5, low stock\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 4\nW 5.5",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-2-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,2,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 453,
-                "bottom": 509,
-                "left": 210,
-                "right": 299,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 4.5, women's 6\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 4.5\nW 6",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-3-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,3,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 453,
-                "bottom": 509,
-                "left": 307,
-                "right": 396,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 5, women's 6.5\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 5\nW 6.5",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-4-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,4,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 517,
-                "bottom": 573,
-                "left": 16,
-                "right": 105,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 5.5, women's 7\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 5.5\nW 7",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-5-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,5,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 517,
-                "bottom": 573,
-                "left": 113,
-                "right": 202,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 6, women's 7.5\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 6\nW 7.5",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-6-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,6,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 517,
-                "bottom": 573,
-                "left": 210,
-                "right": 299,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 6.5, women's 8\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 6.5\nW 8",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-7-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,7,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 517,
-                "bottom": 573,
-                "left": 307,
-                "right": 396,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 7, women's 8.5\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 7\nW 8.5",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-8-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,8,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 581,
-                "bottom": 637,
-                "left": 16,
-                "right": 105,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 7.5, women's 9\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 7.5\nW 9",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-9-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,9,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 581,
-                "bottom": 637,
-                "left": 113,
-                "right": 202,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 8, women's 9.5\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 8\nW 9.5",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-10-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,10,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 581,
-                "bottom": 637,
-                "left": 210,
-                "right": 299,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 8.5, women's 10\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 8.5\nW 10",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-11-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,11,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 581,
-                "bottom": 637,
-                "left": 307,
-                "right": 396,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 9, women's 10.5, low stock\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 9\nW 10.5",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-12-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,12,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 645,
-                "bottom": 701,
-                "left": 16,
-                "right": 105,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 9.5, women's 11, low stock\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 9.5\nW 11",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-13-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,13,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 645,
-                "bottom": 701,
-                "left": 113,
-                "right": 202,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" disabled=\"\" data-testid=\"size-button-sold-out\" aria-label=\"Men's 10, women's 11.5, sold out\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 10\nW 11.5",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-14-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,14,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 645,
-                "bottom": 701,
-                "left": 210,
-                "right": 299,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 10.5, women's 12\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 10.5\nW 12",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-15-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,15,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 645,
-                "bottom": 701,
-                "left": 307,
-                "right": 396,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 11, women's 12.5, low stock\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 11\nW 12.5",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-16-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,16,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 709,
-                "bottom": 765,
-                "left": 16,
-                "right": 105,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 11.5, women's 13\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 11.5\nW 13",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-17-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,17,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 709,
-                "bottom": 765,
-                "left": 113,
-                "right": 202,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 12, women's 13.5\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 12\nW 13.5",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-18-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,18,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 709,
-                "bottom": 765,
-                "left": 210,
-                "right": 299,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 12.5, women's 14\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 12.5\nW 14",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-19-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,19,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 709,
-                "bottom": 765,
-                "left": 307,
-                "right": 396,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 13, women's 14.5\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 13\nW 14.5",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-20-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,20,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 773,
-                "bottom": 829,
-                "left": 16,
-                "right": 105,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 13.5, women's 15\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 13.5\nW 15",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-21-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,21,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 773,
-                "bottom": 829,
-                "left": 113,
-                "right": 202,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 14, women's 15.5\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 14\nW 15.5",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-22-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,22,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 773,
-                "bottom": 829,
-                "left": 210,
-                "right": 299,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 14.5, women's 16\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 14.5\nW 16",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-23-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,23,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 773,
-                "bottom": 829,
-                "left": 307,
-                "right": 396,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" data-testid=\"size-button\" aria-label=\"Men's 15, women's 16.5, low stock\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 15\nW 16.5",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-24-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,24,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 837,
-                "bottom": 893,
-                "left": 16,
-                "right": 105,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" disabled=\"\" data-testid=\"size-button-sold-out\" aria-label=\"Men's 15.5, women's 17, sold out\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 15.5\nW 17",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          },
-          {
-            "node": {
-              "type": "node",
-              "lhId": "1-25-BUTTON",
-              "path": "1,HTML,1,BODY,1,MAIN,2,SECTION,1,UL,25,LI,0,BUTTON",
-              "selector": "section.px-gutter > ul.grid > li > button.relative",
-              "boundingRect": {
-                "top": 837,
-                "bottom": 893,
-                "left": 113,
-                "right": 202,
-                "width": 89,
-                "height": 56
-              },
-              "snippet": "<button type=\"button\" disabled=\"\" data-testid=\"size-button-sold-out\" aria-label=\"Men's 16, women's 17.5, sold out\" class=\"relative flex h-size-button w-full flex-col items-center justify-center ov…\">",
-              "nodeLabel": "M 16\nW 17.5",
-              "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
-            }
-          }
-        ],
-        "debugData": {
-          "type": "debugdata",
-          "impact": "serious",
-          "tags": [
-            "cat.semantics",
-            "wcag21a",
-            "wcag253",
-            "EN-301-549",
-            "EN-9.2.5.3",
-            "RGAAv4",
-            "RGAA-6.1.5"
-          ]
-        }
+        "items": []
       }
     },
     "label": {
@@ -2319,7 +1811,7 @@
               "url": "http://localhost:3000/",
               "urlProvider": "network",
               "line": 0,
-              "column": 45289
+              "column": 0
             }
           },
           {
@@ -2514,7 +2006,7 @@
           {
             "source": {
               "type": "node",
-              "lhId": "1-36-META",
+              "lhId": "1-10-META",
               "path": "1,HTML,0,HEAD,13,META",
               "selector": "head > meta",
               "boundingRect": {
@@ -3384,973 +2876,973 @@
   "timing": {
     "entries": [
       {
-        "startTime": 176544.38,
+        "startTime": 478435.16,
         "name": "lh:config",
-        "duration": 288.66,
+        "duration": 310.44,
         "entryType": "measure"
       },
       {
-        "startTime": 176546.32,
+        "startTime": 478437.79,
         "name": "lh:config:resolveArtifactsToDefns",
-        "duration": 1.78,
+        "duration": 0.76,
         "entryType": "measure"
       },
       {
-        "startTime": 176833.19,
+        "startTime": 478745.65,
         "name": "lh:runner:gather",
-        "duration": 8390.17,
+        "duration": 4724.14,
         "entryType": "measure"
       },
       {
-        "startTime": 176833.38,
+        "startTime": 478745.7,
         "name": "lh:driver:connect",
-        "duration": 34.94,
+        "duration": 123.69,
         "entryType": "measure"
       },
       {
-        "startTime": 176868.48,
+        "startTime": 478869.42,
         "name": "lh:driver:navigate",
-        "duration": 785.09,
+        "duration": 156.76,
         "entryType": "measure"
       },
       {
-        "startTime": 177654.25,
+        "startTime": 479026.27,
         "name": "lh:gather:getBenchmarkIndex",
-        "duration": 1133,
+        "duration": 1063.75,
         "entryType": "measure"
       },
       {
-        "startTime": 178792.53,
+        "startTime": 480090.1,
         "name": "lh:gather:getVersion",
-        "duration": 10.02,
+        "duration": 1.45,
         "entryType": "measure"
       },
       {
-        "startTime": 178805.45,
+        "startTime": 480091.59,
         "name": "lh:gather:getDevicePixelRatio",
-        "duration": 5.89,
+        "duration": 10.81,
         "entryType": "measure"
       },
       {
-        "startTime": 178818.62,
+        "startTime": 480104.32,
         "name": "lh:prepare:navigationMode",
-        "duration": 219.4,
+        "duration": 97.05,
         "entryType": "measure"
       },
       {
-        "startTime": 178822.44,
+        "startTime": 480105,
         "name": "lh:gather:getVersion",
-        "duration": 0.43,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 178909.3,
-        "name": "lh:storage:clearDataForOrigin",
-        "duration": 27.61,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 178937.05,
-        "name": "lh:storage:clearBrowserCaches",
-        "duration": 97.99,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 179036.38,
-        "name": "lh:gather:prepareThrottlingAndNetwork",
-        "duration": 1.63,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 179065.53,
-        "name": "lh:driver:navigate",
-        "duration": 5438,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 184720.34,
-        "name": "lh:computed:NetworkRecords",
-        "duration": 1.37,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 184722,
-        "name": "lh:gather:getArtifact:WebMCP",
-        "duration": 1.86,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 184723.87,
-        "name": "lh:gather:getArtifact:WebMcpSchemaIssues",
-        "duration": 0.04,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 184723.92,
-        "name": "lh:gather:getArtifact:LlmsTxt",
-        "duration": 65.28,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 184789.22,
-        "name": "lh:gather:getArtifact:DevtoolsLog",
-        "duration": 0.03,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 184789.27,
-        "name": "lh:gather:getArtifact:Trace",
-        "duration": 0.01,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 184789.28,
-        "name": "lh:gather:getArtifact:Accessibility",
-        "duration": 357.08,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185146.39,
-        "name": "lh:gather:getArtifact:AnchorElements",
-        "duration": 8.51,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185154.91,
-        "name": "lh:gather:getArtifact:ConsoleMessages",
-        "duration": 0.03,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185154.95,
-        "name": "lh:gather:getArtifact:Doctype",
-        "duration": 0.49,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185155.44,
-        "name": "lh:gather:getArtifact:Inputs",
-        "duration": 1.14,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185156.59,
-        "name": "lh:gather:getArtifact:ImageElements",
-        "duration": 27.98,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185185.46,
-        "name": "lh:gather:getArtifact:InspectorIssues",
-        "duration": 0.81,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185186.32,
-        "name": "lh:gather:getArtifact:LinkElements",
-        "duration": 2.78,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185188.97,
-        "name": "lh:computed:MainResource",
-        "duration": 0.1,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185189.11,
-        "name": "lh:gather:getArtifact:MainDocumentContent",
-        "duration": 1.89,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185191.01,
-        "name": "lh:gather:getArtifact:MetaElements",
-        "duration": 2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185193.02,
-        "name": "lh:gather:getArtifact:NetworkUserAgent",
-        "duration": 0.03,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185193.06,
-        "name": "lh:gather:getArtifact:RobotsTxt",
-        "duration": 2.74,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185195.81,
-        "name": "lh:gather:getArtifact:AgentResourceDiscovery",
-        "duration": 11.95,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185207.8,
-        "name": "lh:gather:getArtifact:Scripts",
-        "duration": 1.42,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185209.27,
-        "name": "lh:gather:getArtifact:SourceMaps",
-        "duration": 0.03,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185209.32,
-        "name": "lh:gather:getArtifact:Stacks",
-        "duration": 7.9,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185209.36,
-        "name": "lh:gather:collectStacks",
-        "duration": 7.82,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185217.23,
-        "name": "lh:gather:getArtifact:ViewportDimensions",
-        "duration": 1.25,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185218.54,
-        "name": "lh:gather:getArtifact:FullPageScreenshot",
-        "duration": 0.07,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185223.67,
-        "name": "lh:runner:audit",
-        "duration": 324.22,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185223.74,
-        "name": "lh:runner:auditing",
-        "duration": 323.81,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185224.44,
-        "name": "lh:audit:is-on-https",
-        "duration": 1.96,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185226.74,
-        "name": "lh:audit:redirects-http",
-        "duration": 0.7,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185227.62,
-        "name": "lh:audit:cumulative-layout-shift",
-        "duration": 60.47,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185227.81,
-        "name": "lh:computed:CumulativeLayoutShift",
-        "duration": 45.56,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185228.15,
-        "name": "lh:computed:ProcessedTrace",
-        "duration": 32.76,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185288.35,
-        "name": "lh:audit:errors-in-console",
-        "duration": 0.98,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185288.72,
-        "name": "lh:computed:JSBundles",
-        "duration": 0.06,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185289.54,
-        "name": "lh:audit:image-aspect-ratio",
-        "duration": 0.93,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185290.76,
-        "name": "lh:audit:image-size-responsive",
-        "duration": 1,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185291.04,
-        "name": "lh:computed:ImageRecords",
-        "duration": 0.16,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185291.94,
-        "name": "lh:audit:deprecations",
-        "duration": 0.93,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185293.28,
-        "name": "lh:audit:third-party-cookies",
-        "duration": 1.39,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185295.07,
-        "name": "lh:audit:valid-source-maps",
-        "duration": 1.56,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185295.86,
-        "name": "lh:computed:EntityClassification",
-        "duration": 0.13,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185296.8,
-        "name": "lh:audit:csp-xss",
-        "duration": 0.71,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185297.65,
-        "name": "lh:audit:has-hsts",
-        "duration": 0.6,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185298.35,
-        "name": "lh:audit:origin-isolation",
         "duration": 0.59,
         "entryType": "measure"
       },
       {
-        "startTime": 185299.09,
+        "startTime": 480154.87,
+        "name": "lh:storage:clearDataForOrigin",
+        "duration": 7.86,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 480162.76,
+        "name": "lh:storage:clearBrowserCaches",
+        "duration": 33.41,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 480199.55,
+        "name": "lh:gather:prepareThrottlingAndNetwork",
+        "duration": 1.81,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 480220.78,
+        "name": "lh:driver:navigate",
+        "duration": 2837.24,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483208.57,
+        "name": "lh:computed:NetworkRecords",
+        "duration": 0.41,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483209.05,
+        "name": "lh:gather:getArtifact:WebMCP",
+        "duration": 1.37,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483210.42,
+        "name": "lh:gather:getArtifact:WebMcpSchemaIssues",
+        "duration": 0.01,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483210.43,
+        "name": "lh:gather:getArtifact:LlmsTxt",
+        "duration": 11.78,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483222.23,
+        "name": "lh:gather:getArtifact:DevtoolsLog",
+        "duration": 0.01,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483222.27,
+        "name": "lh:gather:getArtifact:Trace",
+        "duration": 0,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483222.27,
+        "name": "lh:gather:getArtifact:Accessibility",
+        "duration": 179.46,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483401.75,
+        "name": "lh:gather:getArtifact:AnchorElements",
+        "duration": 6.99,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483408.76,
+        "name": "lh:gather:getArtifact:ConsoleMessages",
+        "duration": 0.01,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483408.77,
+        "name": "lh:gather:getArtifact:Doctype",
+        "duration": 0.62,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483409.4,
+        "name": "lh:gather:getArtifact:Inputs",
+        "duration": 1.5,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483410.92,
+        "name": "lh:gather:getArtifact:ImageElements",
+        "duration": 26.26,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483437.21,
+        "name": "lh:gather:getArtifact:InspectorIssues",
+        "duration": 0.04,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483437.25,
+        "name": "lh:gather:getArtifact:LinkElements",
+        "duration": 2.26,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483439.44,
+        "name": "lh:computed:MainResource",
+        "duration": 0.05,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483439.52,
+        "name": "lh:gather:getArtifact:MainDocumentContent",
+        "duration": 1,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483440.54,
+        "name": "lh:gather:getArtifact:MetaElements",
+        "duration": 1.86,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483442.4,
+        "name": "lh:gather:getArtifact:NetworkUserAgent",
+        "duration": 0.01,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483442.41,
+        "name": "lh:gather:getArtifact:RobotsTxt",
+        "duration": 2.91,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483445.35,
+        "name": "lh:gather:getArtifact:AgentResourceDiscovery",
+        "duration": 9.12,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483454.51,
+        "name": "lh:gather:getArtifact:Scripts",
+        "duration": 1.43,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483455.96,
+        "name": "lh:gather:getArtifact:SourceMaps",
+        "duration": 0.01,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483456.01,
+        "name": "lh:gather:getArtifact:Stacks",
+        "duration": 9.98,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483456.02,
+        "name": "lh:gather:collectStacks",
+        "duration": 9.95,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483466.01,
+        "name": "lh:gather:getArtifact:ViewportDimensions",
+        "duration": 1.37,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483467.4,
+        "name": "lh:gather:getArtifact:FullPageScreenshot",
+        "duration": 0.01,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483469.9,
+        "name": "lh:runner:audit",
+        "duration": 252.18,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483470,
+        "name": "lh:runner:auditing",
+        "duration": 251.88,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483472.38,
+        "name": "lh:audit:is-on-https",
+        "duration": 2.08,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483474.75,
+        "name": "lh:audit:redirects-http",
+        "duration": 10,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483485.1,
+        "name": "lh:audit:cumulative-layout-shift",
+        "duration": 55.68,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483485.59,
+        "name": "lh:computed:CumulativeLayoutShift",
+        "duration": 45.46,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483485.64,
+        "name": "lh:computed:ProcessedTrace",
+        "duration": 32.63,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483540.94,
+        "name": "lh:audit:errors-in-console",
+        "duration": 0.79,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483541.16,
+        "name": "lh:computed:JSBundles",
+        "duration": 0.01,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483541.86,
+        "name": "lh:audit:image-aspect-ratio",
+        "duration": 0.54,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483542.59,
+        "name": "lh:audit:image-size-responsive",
+        "duration": 0.58,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483542.74,
+        "name": "lh:computed:ImageRecords",
+        "duration": 0.09,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483543.3,
+        "name": "lh:audit:deprecations",
+        "duration": 0.42,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483543.86,
+        "name": "lh:audit:third-party-cookies",
+        "duration": 0.54,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483544.54,
+        "name": "lh:audit:valid-source-maps",
+        "duration": 0.68,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483544.77,
+        "name": "lh:computed:EntityClassification",
+        "duration": 0.02,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483545.34,
+        "name": "lh:audit:csp-xss",
+        "duration": 0.41,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483545.87,
+        "name": "lh:audit:has-hsts",
+        "duration": 0.36,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483546.33,
+        "name": "lh:audit:origin-isolation",
+        "duration": 0.37,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483546.82,
         "name": "lh:audit:clickjacking-mitigation",
-        "duration": 0.53,
+        "duration": 0.36,
         "entryType": "measure"
       },
       {
-        "startTime": 185299.74,
+        "startTime": 483547.29,
         "name": "lh:audit:trusted-types-xss",
-        "duration": 0.6,
+        "duration": 0.34,
         "entryType": "measure"
       },
       {
-        "startTime": 185300.5,
+        "startTime": 483547.8,
         "name": "lh:audit:accesskeys",
         "duration": 0.59,
         "entryType": "measure"
       },
       {
-        "startTime": 185301.28,
+        "startTime": 483548.53,
         "name": "lh:audit:aria-allowed-attr",
-        "duration": 3.59,
+        "duration": 3.2,
         "entryType": "measure"
       },
       {
-        "startTime": 185305.05,
+        "startTime": 483551.9,
         "name": "lh:audit:aria-allowed-role",
-        "duration": 2.85,
+        "duration": 2.44,
         "entryType": "measure"
       },
       {
-        "startTime": 185308.1,
+        "startTime": 483554.49,
         "name": "lh:audit:aria-command-name",
-        "duration": 0.99,
+        "duration": 0.5,
         "entryType": "measure"
       },
       {
-        "startTime": 185309.28,
+        "startTime": 483555.12,
         "name": "lh:audit:aria-conditional-attr",
-        "duration": 2.43,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185311.92,
-        "name": "lh:audit:aria-deprecated-role",
-        "duration": 2.73,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185314.8,
-        "name": "lh:audit:aria-dialog-name",
-        "duration": 0.6,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185315.56,
-        "name": "lh:audit:aria-hidden-body",
-        "duration": 3.35,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185319.84,
-        "name": "lh:audit:aria-hidden-focus",
-        "duration": 2.5,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185322.5,
-        "name": "lh:audit:aria-input-field-name",
-        "duration": 0.66,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185323.33,
-        "name": "lh:audit:aria-meter-name",
-        "duration": 0.71,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185324.22,
-        "name": "lh:audit:aria-progressbar-name",
-        "duration": 0.73,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185325.12,
-        "name": "lh:audit:aria-prohibited-attr",
-        "duration": 2.28,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185327.54,
-        "name": "lh:audit:aria-required-attr",
-        "duration": 2.35,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185330.56,
-        "name": "lh:audit:aria-required-children",
-        "duration": 2.27,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185333.26,
-        "name": "lh:audit:aria-required-parent",
-        "duration": 1.43,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185334.88,
-        "name": "lh:audit:aria-roles",
-        "duration": 2.34,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185337.37,
-        "name": "lh:audit:aria-text",
-        "duration": 1.01,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185338.56,
-        "name": "lh:audit:aria-toggle-field-name",
-        "duration": 1.49,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185340.31,
-        "name": "lh:audit:aria-tooltip-name",
-        "duration": 1.58,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185342.3,
-        "name": "lh:audit:aria-treeitem-name",
-        "duration": 2.15,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185344.71,
-        "name": "lh:audit:aria-valid-attr-value",
-        "duration": 3.11,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185347.98,
-        "name": "lh:audit:aria-valid-attr",
-        "duration": 39.89,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185388.04,
-        "name": "lh:audit:button-name",
-        "duration": 2.7,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185390.9,
-        "name": "lh:audit:bypass",
-        "duration": 1.12,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185392.17,
-        "name": "lh:audit:color-contrast",
-        "duration": 5.94,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185398.33,
-        "name": "lh:audit:definition-list",
         "duration": 2.05,
         "entryType": "measure"
       },
       {
-        "startTime": 185400.52,
-        "name": "lh:audit:dlitem",
-        "duration": 1.12,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185401.77,
-        "name": "lh:audit:document-title",
-        "duration": 2.12,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185404.01,
-        "name": "lh:audit:duplicate-id-aria",
-        "duration": 2.69,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185406.84,
-        "name": "lh:audit:empty-heading",
-        "duration": 2.35,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185409.32,
-        "name": "lh:audit:form-field-multiple-labels",
-        "duration": 0.98,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185410.43,
-        "name": "lh:audit:frame-title",
-        "duration": 1.1,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185411.66,
-        "name": "lh:audit:heading-order",
-        "duration": 2.12,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185414.01,
-        "name": "lh:audit:html-has-lang",
-        "duration": 2.19,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185416.32,
-        "name": "lh:audit:html-lang-valid",
-        "duration": 2.17,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185418.64,
-        "name": "lh:audit:html-xml-lang-mismatch",
-        "duration": 1.13,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185419.89,
-        "name": "lh:audit:identical-links-same-purpose",
-        "duration": 1.11,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185421.18,
-        "name": "lh:audit:image-alt",
-        "duration": 1.95,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185423.28,
-        "name": "lh:audit:image-redundant-alt",
-        "duration": 3.86,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185427.27,
-        "name": "lh:audit:input-button-name",
-        "duration": 1.31,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185428.72,
-        "name": "lh:audit:input-image-alt",
-        "duration": 1.33,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185430.18,
-        "name": "lh:audit:label-content-name-mismatch",
-        "duration": 30.86,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185461.19,
-        "name": "lh:audit:label",
-        "duration": 1.09,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185462.4,
-        "name": "lh:audit:landmark-one-main",
-        "duration": 1.96,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185464.48,
-        "name": "lh:audit:link-name",
-        "duration": 2.47,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185467.06,
-        "name": "lh:audit:link-in-text-block",
-        "duration": 2.89,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185470.28,
-        "name": "lh:audit:list",
+        "startTime": 483557.28,
+        "name": "lh:audit:aria-deprecated-role",
         "duration": 2.08,
         "entryType": "measure"
       },
       {
-        "startTime": 185472.56,
+        "startTime": 483559.5,
+        "name": "lh:audit:aria-dialog-name",
+        "duration": 0.64,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483560.3,
+        "name": "lh:audit:aria-hidden-body",
+        "duration": 2.41,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483562.86,
+        "name": "lh:audit:aria-hidden-focus",
+        "duration": 2.84,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483565.89,
+        "name": "lh:audit:aria-input-field-name",
+        "duration": 0.68,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483566.73,
+        "name": "lh:audit:aria-meter-name",
+        "duration": 0.64,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483567.52,
+        "name": "lh:audit:aria-progressbar-name",
+        "duration": 0.74,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483568.41,
+        "name": "lh:audit:aria-prohibited-attr",
+        "duration": 2.18,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483570.71,
+        "name": "lh:audit:aria-required-attr",
+        "duration": 1.98,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483572.82,
+        "name": "lh:audit:aria-required-children",
+        "duration": 0.66,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483573.59,
+        "name": "lh:audit:aria-required-parent",
+        "duration": 0.67,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483574.41,
+        "name": "lh:audit:aria-roles",
+        "duration": 1.8,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483576.33,
+        "name": "lh:audit:aria-text",
+        "duration": 0.93,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483577.42,
+        "name": "lh:audit:aria-toggle-field-name",
+        "duration": 29.91,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483607.48,
+        "name": "lh:audit:aria-tooltip-name",
+        "duration": 0.91,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483608.54,
+        "name": "lh:audit:aria-treeitem-name",
+        "duration": 1.01,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483609.69,
+        "name": "lh:audit:aria-valid-attr-value",
+        "duration": 2.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483612.13,
+        "name": "lh:audit:aria-valid-attr",
+        "duration": 2.23,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483614.58,
+        "name": "lh:audit:button-name",
+        "duration": 2.33,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483617.09,
+        "name": "lh:audit:bypass",
+        "duration": 1.05,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483618.26,
+        "name": "lh:audit:color-contrast",
+        "duration": 2.02,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483620.42,
+        "name": "lh:audit:definition-list",
+        "duration": 1.41,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483621.96,
+        "name": "lh:audit:dlitem",
+        "duration": 1.08,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483623.16,
+        "name": "lh:audit:document-title",
+        "duration": 2.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483625.58,
+        "name": "lh:audit:duplicate-id-aria",
+        "duration": 2.7,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483628.45,
+        "name": "lh:audit:empty-heading",
+        "duration": 2.22,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483630.84,
+        "name": "lh:audit:form-field-multiple-labels",
+        "duration": 1.02,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483631.99,
+        "name": "lh:audit:frame-title",
+        "duration": 1.02,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483633.17,
+        "name": "lh:audit:heading-order",
+        "duration": 1.94,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483635.26,
+        "name": "lh:audit:html-has-lang",
+        "duration": 1.97,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483637.35,
+        "name": "lh:audit:html-lang-valid",
+        "duration": 1.83,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483639.33,
+        "name": "lh:audit:html-xml-lang-mismatch",
+        "duration": 1.06,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483640.51,
+        "name": "lh:audit:identical-links-same-purpose",
+        "duration": 1.08,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483641.7,
+        "name": "lh:audit:image-alt",
+        "duration": 1.73,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483643.55,
+        "name": "lh:audit:image-redundant-alt",
+        "duration": 2.16,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483645.89,
+        "name": "lh:audit:input-button-name",
+        "duration": 1.71,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483647.72,
+        "name": "lh:audit:input-image-alt",
+        "duration": 1.2,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483649.04,
+        "name": "lh:audit:label-content-name-mismatch",
+        "duration": 1.9,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483663.22,
+        "name": "lh:audit:label",
+        "duration": 1.11,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483664.43,
+        "name": "lh:audit:landmark-one-main",
+        "duration": 1.76,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483666.29,
+        "name": "lh:audit:link-name",
+        "duration": 1.11,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483667.5,
+        "name": "lh:audit:link-in-text-block",
+        "duration": 1.11,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483668.73,
+        "name": "lh:audit:list",
+        "duration": 1.97,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483670.82,
         "name": "lh:audit:listitem",
-        "duration": 3.46,
+        "duration": 2.17,
         "entryType": "measure"
       },
       {
-        "startTime": 185476.2,
+        "startTime": 483673.13,
         "name": "lh:audit:meta-refresh",
-        "duration": 3.18,
+        "duration": 1.19,
         "entryType": "measure"
       },
       {
-        "startTime": 185479.65,
+        "startTime": 483674.44,
         "name": "lh:audit:meta-viewport",
-        "duration": 6.87,
+        "duration": 1.9,
         "entryType": "measure"
       },
       {
-        "startTime": 185486.84,
+        "startTime": 483676.49,
         "name": "lh:audit:object-alt",
-        "duration": 1.29,
+        "duration": 1.28,
         "entryType": "measure"
       },
       {
-        "startTime": 185488.24,
+        "startTime": 483677.88,
         "name": "lh:audit:select-name",
-        "duration": 1.36,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185489.71,
-        "name": "lh:audit:skip-link",
         "duration": 1.31,
         "entryType": "measure"
       },
       {
-        "startTime": 185491.12,
+        "startTime": 483679.29,
+        "name": "lh:audit:skip-link",
+        "duration": 1.19,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483680.59,
         "name": "lh:audit:tabindex",
-        "duration": 1.47,
+        "duration": 1.43,
         "entryType": "measure"
       },
       {
-        "startTime": 185492.71,
+        "startTime": 483682.18,
         "name": "lh:audit:table-duplicate-name",
-        "duration": 1.47,
+        "duration": 1.45,
         "entryType": "measure"
       },
       {
-        "startTime": 185494.32,
+        "startTime": 483683.74,
         "name": "lh:audit:table-fake-caption",
-        "duration": 1.75,
+        "duration": 1.49,
         "entryType": "measure"
       },
       {
-        "startTime": 185496.2,
+        "startTime": 483685.33,
         "name": "lh:audit:target-size",
-        "duration": 3.04,
+        "duration": 1.65,
         "entryType": "measure"
       },
       {
-        "startTime": 185499.4,
+        "startTime": 483687.09,
         "name": "lh:audit:td-has-header",
-        "duration": 2.39,
+        "duration": 1.46,
         "entryType": "measure"
       },
       {
-        "startTime": 185501.91,
+        "startTime": 483688.67,
         "name": "lh:audit:td-headers-attr",
-        "duration": 2.78,
+        "duration": 1.63,
         "entryType": "measure"
       },
       {
-        "startTime": 185504.81,
+        "startTime": 483690.4,
         "name": "lh:audit:th-has-data-cells",
-        "duration": 2.72,
+        "duration": 1.62,
         "entryType": "measure"
       },
       {
-        "startTime": 185507.7,
+        "startTime": 483692.14,
         "name": "lh:audit:valid-lang",
-        "duration": 1.75,
+        "duration": 1.5,
         "entryType": "measure"
       },
       {
-        "startTime": 185509.55,
+        "startTime": 483693.75,
         "name": "lh:audit:video-caption",
-        "duration": 1.81,
+        "duration": 1.65,
         "entryType": "measure"
       },
       {
-        "startTime": 185511.38,
+        "startTime": 483695.42,
         "name": "lh:audit:custom-controls-labels",
-        "duration": 0.57,
+        "duration": 0.02,
         "entryType": "measure"
       },
       {
-        "startTime": 185511.95,
+        "startTime": 483695.44,
         "name": "lh:audit:custom-controls-roles",
-        "duration": 0.01,
+        "duration": 0,
         "entryType": "measure"
       },
       {
-        "startTime": 185511.96,
+        "startTime": 483695.45,
         "name": "lh:audit:focus-traps",
-        "duration": 0.01,
+        "duration": 0,
         "entryType": "measure"
       },
       {
-        "startTime": 185511.99,
+        "startTime": 483695.46,
         "name": "lh:audit:focusable-controls",
-        "duration": 0.01,
+        "duration": 0,
         "entryType": "measure"
       },
       {
-        "startTime": 185512,
+        "startTime": 483695.46,
         "name": "lh:audit:interactive-element-affordance",
-        "duration": 0.01,
+        "duration": 0,
         "entryType": "measure"
       },
       {
-        "startTime": 185512.03,
+        "startTime": 483695.47,
         "name": "lh:audit:logical-tab-order",
-        "duration": 0.01,
+        "duration": 0,
         "entryType": "measure"
       },
       {
-        "startTime": 185512.04,
+        "startTime": 483695.48,
         "name": "lh:audit:managed-focus",
         "duration": 0,
         "entryType": "measure"
       },
       {
-        "startTime": 185512.04,
+        "startTime": 483695.48,
         "name": "lh:audit:offscreen-content-hidden",
-        "duration": 0.01,
+        "duration": 0,
         "entryType": "measure"
       },
       {
-        "startTime": 185512.06,
+        "startTime": 483695.49,
         "name": "lh:audit:use-landmarks",
-        "duration": 0.01,
+        "duration": 0,
         "entryType": "measure"
       },
       {
-        "startTime": 185512.08,
+        "startTime": 483695.5,
         "name": "lh:audit:visual-order-follows-dom",
         "duration": 0,
         "entryType": "measure"
       },
       {
-        "startTime": 185512.2,
+        "startTime": 483695.6,
         "name": "lh:audit:autocomplete-valid",
-        "duration": 0.85,
+        "duration": 0.72,
         "entryType": "measure"
       },
       {
-        "startTime": 185513.16,
+        "startTime": 483696.43,
         "name": "lh:audit:presentation-role-conflict",
-        "duration": 1.65,
+        "duration": 1.37,
         "entryType": "measure"
       },
       {
-        "startTime": 185514.92,
+        "startTime": 483697.9,
         "name": "lh:audit:svg-img-alt",
-        "duration": 1.45,
+        "duration": 1.41,
         "entryType": "measure"
       },
       {
-        "startTime": 185516.48,
+        "startTime": 483699.42,
         "name": "lh:audit:doctype",
-        "duration": 0.61,
+        "duration": 0.36,
         "entryType": "measure"
       },
       {
-        "startTime": 185517.25,
+        "startTime": 483699.91,
         "name": "lh:audit:charset",
-        "duration": 3.37,
+        "duration": 0.5,
         "entryType": "measure"
       },
       {
-        "startTime": 185520.73,
+        "startTime": 483711.49,
         "name": "lh:audit:geolocation-on-start",
-        "duration": 0.5,
+        "duration": 0.52,
         "entryType": "measure"
       },
       {
-        "startTime": 185521.34,
+        "startTime": 483712.13,
         "name": "lh:audit:inspector-issues",
-        "duration": 0.48,
+        "duration": 0.45,
         "entryType": "measure"
       },
       {
-        "startTime": 185521.9,
+        "startTime": 483712.66,
         "name": "lh:audit:js-libraries",
-        "duration": 0.33,
+        "duration": 0.32,
         "entryType": "measure"
       },
       {
-        "startTime": 185522.34,
+        "startTime": 483713.12,
         "name": "lh:audit:notification-on-start",
-        "duration": 0.49,
+        "duration": 0.4,
         "entryType": "measure"
       },
       {
-        "startTime": 185522.93,
+        "startTime": 483713.62,
         "name": "lh:audit:paste-preventing-inputs",
-        "duration": 12.5,
+        "duration": 0.35,
         "entryType": "measure"
       },
       {
-        "startTime": 185535.87,
+        "startTime": 483714.08,
         "name": "lh:audit:baseline",
-        "duration": 2.24,
+        "duration": 1.02,
         "entryType": "measure"
       },
       {
-        "startTime": 185538.23,
+        "startTime": 483715.22,
         "name": "lh:audit:meta-description",
-        "duration": 0.47,
+        "duration": 0.35,
         "entryType": "measure"
       },
       {
-        "startTime": 185538.82,
+        "startTime": 483715.69,
         "name": "lh:audit:http-status-code",
-        "duration": 0.57,
+        "duration": 0.44,
         "entryType": "measure"
       },
       {
-        "startTime": 185539.54,
+        "startTime": 483716.24,
         "name": "lh:audit:link-text",
-        "duration": 0.5,
+        "duration": 0.34,
         "entryType": "measure"
       },
       {
-        "startTime": 185540.15,
+        "startTime": 483716.68,
         "name": "lh:audit:crawlable-anchors",
-        "duration": 1.27,
+        "duration": 0.35,
         "entryType": "measure"
       },
       {
-        "startTime": 185541.55,
+        "startTime": 483717.14,
         "name": "lh:audit:is-crawlable",
-        "duration": 1.28,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185542.95,
-        "name": "lh:audit:robots-txt",
-        "duration": 0.39,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 185543.45,
-        "name": "lh:audit:hreflang",
         "duration": 0.46,
         "entryType": "measure"
       },
       {
-        "startTime": 185544.03,
+        "startTime": 483717.7,
+        "name": "lh:audit:robots-txt",
+        "duration": 0.34,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483718.15,
+        "name": "lh:audit:hreflang",
+        "duration": 0.37,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 483718.63,
         "name": "lh:audit:canonical",
-        "duration": 0.43,
+        "duration": 0.42,
         "entryType": "measure"
       },
       {
-        "startTime": 185544.54,
+        "startTime": 483719.14,
         "name": "lh:audit:structured-data",
-        "duration": 0.22,
+        "duration": 0.25,
         "entryType": "measure"
       },
       {
-        "startTime": 185544.86,
+        "startTime": 483719.49,
         "name": "lh:audit:agent-accessibility-tree",
-        "duration": 0.41,
+        "duration": 0.37,
         "entryType": "measure"
       },
       {
-        "startTime": 185545.34,
+        "startTime": 483719.94,
         "name": "lh:audit:webmcp-registered-tools",
-        "duration": 0.28,
+        "duration": 0.23,
         "entryType": "measure"
       },
       {
-        "startTime": 185545.69,
+        "startTime": 483720.24,
         "name": "lh:audit:webmcp-form-coverage",
-        "duration": 0.26,
+        "duration": 0.23,
         "entryType": "measure"
       },
       {
-        "startTime": 185546.06,
+        "startTime": 483720.57,
         "name": "lh:audit:webmcp-schema-validity",
-        "duration": 0.43,
+        "duration": 0.32,
         "entryType": "measure"
       },
       {
-        "startTime": 185546.63,
+        "startTime": 483721,
         "name": "lh:audit:llms-txt",
         "duration": 0.41,
         "entryType": "measure"
       },
       {
-        "startTime": 185547.14,
+        "startTime": 483721.52,
         "name": "lh:audit:ard-schema",
-        "duration": 0.4,
+        "duration": 0.35,
         "entryType": "measure"
       },
       {
-        "startTime": 185547.55,
+        "startTime": 483721.88,
         "name": "lh:runner:generate",
-        "duration": 0.34,
+        "duration": 0.2,
         "entryType": "measure"
       }
     ],
-    "total": 8714.39
+    "total": 4976.320000000001
   },
   "i18n": {
     "rendererFormattedStrings": {},
@@ -4814,7 +4306,7 @@
       "core/audits/accessibility/input-image-alt.js | description": [
         "audits[input-image-alt].description"
       ],
-      "core/audits/accessibility/label-content-name-mismatch.js | failureTitle": [
+      "core/audits/accessibility/label-content-name-mismatch.js | title": [
         "audits[label-content-name-mismatch].title"
       ],
       "core/audits/accessibility/label-content-name-mismatch.js | description": [

@@ -22,10 +22,11 @@ export function SizeButton({ size }: { size: Size }) {
       type="button"
       disabled={size.status === "sold_out"}
       data-testid={size.status === "sold_out" ? "size-button-sold-out" : "size-button"}
-      aria-label={`Men's ${size.men}, women's ${size.women}${spoken[size.status]}`}
+      // The name starts with the visible text so voice control ("tap M 4.5") still finds it.
+      aria-label={`M ${size.men} W ${size.women}: men's ${size.men}, women's ${size.women}${spoken[size.status]}`}
       className={`${base} ${states[size.status]}`}
     >
-      <span className="text-base leading-5 font-semibold">M {size.men}</span>
+      <span className="text-base leading-5 font-semibold">M {size.men}</span>{" "}
       <span className="text-sm leading-[1.125rem]">W {size.women}</span>
       {size.status === "low_stock" && (
         <span aria-hidden="true" className="absolute top-1 right-1 size-2 rounded-full bg-low-stock" />
