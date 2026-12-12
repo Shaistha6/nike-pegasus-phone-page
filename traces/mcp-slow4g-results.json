@@ -1,0 +1,16 @@
+{
+  "recorded": "2026-12-12",
+  "tool": "Chrome DevTools MCP (emulate, navigate_page with initScript, performance_start_trace/stop_trace, evaluate_script, lighthouse_audit)",
+  "target": "http://localhost:3000/ (local production build: npm run build && npm start)",
+  "settings": { "viewport": "375x812x3,mobile,touch", "network": "Slow 4G preset", "cpuThrottlingRate": 4, "cache": "ignored on every navigation" },
+  "grid_sampling": "top edge of [data-testid=size-grid] read on every animation frame from the first frame for 15 s (or until trace stop)",
+  "runs": [
+    { "run": 1, "trace_file": null, "html_received_ms": 634, "first_paint_ms": 2092, "lcp_ms": 2092, "lcp_element": "H1: Nike Pegasus 43", "photo_arrives_ms": 1360, "font_arrives_ms": 2284, "fonts_ready_ms": 2345, "load_ms": 2634, "grid_top_first_paint_px": 425.25, "grid_top_loaded_px": 425.25, "grid_min_px": 425.25, "grid_max_px": 425.25, "samples": 812, "cls": 0, "layout_shift_entries": 0 },
+    { "run": 2, "trace_file": "mcp-slow4g-run2.json.gz", "trace_lcp_ms": 1812, "trace_cls": 0, "html_received_ms": 620, "first_paint_ms": 1816, "lcp_ms": 1816, "lcp_element": "H1: Nike Pegasus 43", "photo_arrives_ms": 1646, "font_arrives_ms": 1052, "fonts_ready_ms": 1862, "load_ms": 1870, "grid_top_first_paint_px": 425.25, "grid_top_loaded_px": 425.25, "grid_min_px": 425.25, "grid_max_px": 425.25, "samples": 634, "cls": 0, "layout_shift_entries": 0 },
+    { "run": 3, "trace_file": "mcp-slow4g-run3.json.gz", "trace_lcp_ms": 1153, "trace_cls": 0, "html_received_ms": 615, "first_paint_ms": 1156, "lcp_ms": 1156, "lcp_element": "H1: Nike Pegasus 43", "photo_arrives_ms": 1469, "font_arrives_ms": 895, "fonts_ready_ms": 1178, "load_ms": 1474, "grid_top_first_paint_px": 425.25, "grid_top_loaded_px": 425.25, "grid_min_px": 425.25, "grid_max_px": 425.25, "samples": 787, "cls": 0, "layout_shift_entries": 0 }
+  ],
+  "watched_elements": { "size-grid": 1, "size-button": 22, "size-button-sold-out": 4, "main-photo": 1, "price": 1 },
+  "min_button_side_px": 56,
+  "price": "in the first HTML response",
+  "lighthouse_mcp": { "device": "mobile", "accessibility": 100, "best_practices": 100, "seo": 63, "agentic_browsing": 100, "performance": "not reported by the MCP tool", "failed_audits": ["label-content-name-mismatch (26 size buttons)", "is-crawlable (meta robots noindex)"], "report": "mcp-lighthouse/report.html" }
+}
