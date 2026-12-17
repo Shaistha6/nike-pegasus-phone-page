@@ -2,7 +2,35 @@
 
 Recorded 12 December 2026 against the settings in Diego Salazar's "Web Platform Slow 4G Mobile Check Profile".
 
-## Result
+## Live page results (17 December 2026)
+
+Checked on the live Vercel page, https://size-run-pegasus-43.vercel.app, after switching the stock to the 8 December 2026 snapshot (10 in stock, 7 low stock, 9 sold out).
+
+**Lighthouse 13.9, mobile, profile settings** (simulated Slow 4G, 4× CPU, 375 × 812 at 3×):
+
+| Run | Performance | Accessibility | Best practices | SEO | First paint | Largest content | Blocking time | Layout shift | Page weight |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 99 | 100 | 100 | 63 | 1.1 s | 1.1 s | 90 ms | 0 | 201 KB |
+| 2 | 100 | 100 | 100 | 63 | 1.0 s | 1.0 s | 60 ms | 0 | 201 KB |
+| 3 | 100 | 100 | 100 | 63 | 0.9 s | 0.9 s | 40 ms | 0 | 201 KB |
+
+SEO is 63 only because of the page's deliberate "noindex" setting.
+
+**Chrome DevTools MCP grid check** (Slow 4G, 4× CPU, 375 × 812 at 3×): the grid's top edge was at 425.25 px in all 350 frames from first paint to load, with 0 layout shift.
+
+**Sold-out sizes:** all 9 are disabled, greyed (#E5E5E5), slashed, can't be focused, and register no taps. They keep their place in the grid at full size.
+
+**Watched elements on the live page:** `size-grid` 1, `size-button` 17, `size-button-sold-out` 9, `main-photo` 1, `price` 1. Every button is 80 × 56 px.
+
+| `speed-budget.json` key | Budget | Live result | Pass? |
+|---|---|---|---|
+| `performance_score_min` | 90 | 99–100 | Yes |
+| `size_grid_shift_px_max` | 0 | 0 px | Yes |
+| `size_button_min_px` | 44 | 56 px | Yes |
+
+Reports: [traces/live/](traces/live/).
+
+## Result (local build, 12 December 2026)
 
 **The size grid did not move.** In every run, its top edge was at 425.25 CSS px at first paint and still at 425.25 px when the page had fully loaded. It also stayed there when the photo and font were made to arrive 4 seconds late.
 
@@ -122,7 +150,7 @@ Lighthouse's simulated timings are faster than the trace's real slowed timings. 
 ## Open issues
 
 1. **The main photo is not yet the largest-content element.** Chrome skips the placeholder as too plain to count, so the name heading is reported instead. With a real photo, `main-photo` should become the largest element, as the profile expects. It will then need a source at least 1125 px wide for a 3× screen, and the trace should be re-run.
-2. **Re-run on the live page** once it's deployed to Vercel, as the profile requires.
+2. ~~**Re-run on the live page**~~ **Done** on 17 December 2026. See [Live page results](#live-page-results-17-december-2026).
 3. **The page still says "Launch date: 10 December 2026"**, which has now passed.
 4. ~~**Size button names don't match their visible text**~~ **Fixed.** Each button's name now starts with its visible text, for example "M 4.5 W 6: men's 4.5, women's 6, low stock". A re-run of the MCP Lighthouse audit passes the check (accessibility still 100, 49 of 50 audits passed; only the intended "noindex" fails). A Slow 4G re-check showed the grid still at 425.25 px with 0 layout shift, and every button still 56 px.
 
