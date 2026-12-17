@@ -1,4 +1,5 @@
-import rows from "@/Pegasus 43 size and stock list.json";
+// Stock comes from the dated 8 December 2026 snapshot (9 sold out, 7 low stock, 10 in stock).
+import rows from "@/Pegasus Size and Stock Snapshot, 8 December 2026.json";
 
 export type StockStatus = "in_stock" | "low_stock" | "sold_out";
 
